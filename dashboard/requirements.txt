@@ -1,0 +1,10 @@
+# Dependencies for the Streamlit dashboard ONLY (not the notebooks).
+# Point Streamlit Community Cloud's "Python dependencies file path"
+# (Advanced settings, at deploy time) to this file instead of the
+# root requirements.txt — the dashboard just reads precomputed CSVs,
+# so it doesn't need prophet, lightgbm, or jupyter, all of which add
+# build time and (for prophet especially) build-failure risk on a
+# free-tier cloud build.
+pandas>=2.0
+plotly>=5.18
+streamlit>=1.32

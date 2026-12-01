@@ -1,0 +1,23 @@
+# Data wrangling
+pandas>=2.0
+numpy>=1.24
+
+# Forecasting models
+prophet>=1.1.5
+lightgbm>=4.1
+
+# Validation / metrics
+scikit-learn>=1.3
+
+# Visualization
+matplotlib>=3.7
+seaborn>=0.12
+plotly>=5.18
+
+# Dashboard
+streamlit>=1.32
+
+# Notebooks
+jupyter>=1.0
+ipykernel>=6.29
+statsmodels>=0.14
